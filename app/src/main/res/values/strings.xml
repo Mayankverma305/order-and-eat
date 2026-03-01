@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Order and Eat</string>
+    <string name="locationAcess">Hey there
+
+    To provide you with the best food options nearby we need access to your location. Dont worry, we respect your privacy and wont share your location without your permission.
+
+    By enabling location access, youll get to:
+
+    Discover restaurants, cafes, and eateries near you.
+    Get accurate delivery estimates for your orders.
+    Find pickup locations conveniently.</string>
+
+    <string-array name="Location">
+        <item>CG</item>
+        <item>Mp</item>
+        <item>Gujrat</item>
+        <item>Puna</item>
+        <item>Hydrabad</item>
+    </string-array>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="title_activity_main_home">Main_Home_Activity</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+
+</resources>

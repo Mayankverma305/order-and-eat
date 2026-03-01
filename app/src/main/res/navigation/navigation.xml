@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigation"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragmente"
+        android:name="com.example.orderandeat.Fragment.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" />
+    <fragment
+        android:id="@+id/cart_Fragment"
+        android:name="com.example.orderandeat.Fragment.cart_Fragment"
+        android:label="fragment_cart_"
+        tools:layout="@layout/fragment_cart_" >
+        <action
+            android:id="@+id/action_cart_Fragment_to_homeFragmente"
+            app:destination="@id/homeFragmente" />
+    </fragment>
+    <fragment
+        android:id="@+id/history_Fragment"
+        android:name="com.example.orderandeat.Fragment.History_Fragment"
+        android:label="fragment_history_"
+        tools:layout="@layout/fragment_history_" >
+        <action
+            android:id="@+id/action_history_Fragment_to_homeFragmente"
+            app:destination="@id/homeFragmente" />
+    </fragment>
+    <fragment
+        android:id="@+id/profile_Fragment"
+        android:name="com.example.orderandeat.Fragment.Profile_Fragment"
+        android:label="fragment_profile_"
+        tools:layout="@layout/fragment_profile_" >
+        <action
+            android:id="@+id/action_profile_Fragment_to_homeFragmente"
+            app:destination="@id/homeFragmente" />
+    </fragment>
+    <fragment
+        android:id="@+id/search_Fragment"
+        android:name="com.example.orderandeat.Fragment.Search_Fragment"
+        android:label="fragment_search_"
+        tools:layout="@layout/fragment_search_" >
+        <action
+            android:id="@+id/action_search_Fragment_to_homeFragmente"
+            app:destination="@id/homeFragmente" />
+    </fragment>
+</navigation>
